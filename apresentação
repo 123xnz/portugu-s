@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guião de Apresentação Oral: Democracia e Instituições Políticas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: #f3f4f6;
+        }
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        header {
+            border-bottom: 3px solid #1e3a8a;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #1e3a8a;
+            margin: 0 0 8px 0;
+            font-size: 1.8em;
+        }
+        .meta {
+            font-size: 0.95em;
+            color: #4b5563;
+        }
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-left: 4px solid #2563eb;
+            background-color: #f8fafc;
+            border-radius: 0 8px 8px 0;
+        }
+        h2 {
+            color: #1e40af;
+            margin-top: 0;
+            font-size: 1.3em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .tempo {
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 0.75em;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        .fala {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            padding: 15px 20px;
+            border-radius: 6px;
+            margin: 12px 0;
+            font-style: italic;
+            color: #111827;
+        }
+        .nota-orador {
+            font-size: 0.9em;
+            color: #b45309;
+            background-color: #fef3c7;
+            padding: 8px 12px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: #1e3a8a;
+        }
+        @media print {
+            body { background: #fff; margin: 0; }
+            .container { box-shadow: none; padding: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Guião de Apresentação Oral: Democracia e Instituições Políticas</h1>
+        <div class="meta">
+            <strong>Duração estimada:</strong> 7 a 10 minutos &nbsp;|&nbsp; 
+            <strong>Estrutura:</strong> Introdução, 2 Blocos Temáticos e Conclusão
+        </div>
+    </header>
+
+    <!-- INTRODUÇÃO -->
+    <section>
+        <h2>1. Introdução <span class="tempo">1 min</span></h2>
+        <div class="nota-orador">💡 Nota: Olhar para a audiência, manter postura aberta e apresentar o tema com clareza.</div>
+        <div class="fala">
+            "Bom dia a todos. Hoje vamos falar sobre <strong>Democracia e Instituições Políticas</strong>, focando-nos numa questão central: como é que um Estado democrático como Portugal protege a sua liberdade e as suas instituições? Para responder a isto, vamos analisar dois pilares fundamentais: primeiro, o papel da Defesa Nacional segundo a nossa Constituição; e segundo, o contributo — mas também os limites — da União Europeia na defesa da paz e da democracia."
+        </div>
+    </section>
+
+    <!-- BLOCO 1: DEFESA NACIONAL E CRP -->
+    <section>
+        <h2>2. Objetivos da Defesa Nacional na Constituição <span class="tempo">3 - 4 min</span></h2>
+        <div class="nota-orador">💡 Nota: Destacar o Artigo 273.º da Constituição da República Portuguesa (CRP) e a subordinação militar ao poder civil.</div>
+        
+        <p><strong>Pontos-chave a abordar:</strong></p>
+        <ul>
+            <li><strong>Enquadramento Constitucional (Artigo 273.º da CRP):</strong> A Defesa Nacional é uma obrigação do Estado e existe para servir e proteger a democracia, nunca para a substituir.</li>
+            <li><strong>Objetivos principais:</strong> Garantir a independência nacional, a integridade do território e a liberdade e segurança das populações contra qualquer agressão ou ameaça externa.</li>
+            <li><strong>Proteção das instituições democráticas:</strong> Toda a atuação da Defesa Nacional deve respeitar rigorosamente a ordem constitucional, o Estado de Direito democrático e as convenções internacionais.</li>
+            <li><strong>Subordinação ao poder político democrático:</strong> Numa democracia, as Forças Armadas são apartidárias e estão subordinadas aos órgãos de soberania eleitos (Presidente da República como Comandante Supremo, Assembleia da República e Governo).</li>
+        </ul>
+
+        <div class="fala">
+            "Começando pelo plano interno, a atual Constituição da República Portuguesa, no seu artigo 273.º, define claramente que a Defesa Nacional não serve apenas para proteger fronteiras físicas. O seu objetivo central é garantir a independência nacional, a integridade do território e a liberdade e segurança das populações, mas sempre <strong>no estrito respeito pela ordem constitucional e pelas instituições democráticas</strong>. Ou seja, a força militar existe para proteger o regime democrático contra ameaças externas, estando totalmente subordinada ao poder político civil e democraticamente eleito."
+        </div>
+    </section>
+
+    <!-- BLOCO 2: UNIÃO EUROPEIA -->
+    <section>
+        <h2>3. A União Europeia: Importância, Contributos e Limites <span class="tempo">3 - 4 min</span></h2>
+        <div class="nota-orador">💡 Nota: Equilibrar a análise — mostrar os sucessos históricos da UE, mas ser crítico quanto às suas fragilidades atuais.</div>
+
+        <p><strong>Importância e Contributos:</strong></p>
+        <ul>
+            <li><strong>Projeto de Paz:</strong> Nascida após a Segunda Guerra Mundial, a UE transformou antigos inimigos em parceiros através da interdependência económica e política (Prémio Nobel da Paz em 2012).</li>
+            <li><strong>Salvaguarda da Democracia:</strong> O respeito pelos direitos humanos, pela liberdade e pelo Estado de Direito são condições obrigatórias para aderir e permanecer na União (Critérios de Copenhaga e Artigo 2.º do Tratado da UE).</li>
+            <li><strong>Apoio à consolidação democrática:</strong> Para países como Portugal (após o 25 de Abril), a adesão em 1986 foi decisiva para estabilizar a democracia e modernizar o país.</li>
+        </ul>
+
+        <p><strong>Limites e Desafios:</strong></p>
+        <ul>
+            <li><strong>Falta de uma Defesa Comum autónoma:</strong> A UE continua muito dependente da NATO e dos Estados Unidos em matéria militar, tendo dificuldades em agir rapidamente como uma única potência geopolítica.</li>
+            <li><strong>Divergências internas e regra da unanimidade:</strong> Em política externa e de segurança, a necessidade de unanimidade entre os 27 Estados-Membros bloqueia ou atrasa decisões urgentes.</li>
+            <li><strong>Erosão democrática interna e populismos:</strong> A UE enfrenta desafios internos com governos de alguns Estados-Membros que põem em causa a independência judicial e a liberdade de imprensa, revelando limitações na aplicação rápida de sanções eficazes.</li>
+        </ul>
+
+        <div class="fala">
+            "Passando para a dimensão europeia, a segurança da nossa democracia não se faz apenas dentro de portas. A União Europeia nasceu precisamente para garantir a paz na Europa através da cooperação económica e política. O seu contributo é imenso: exige que todos os Estados-Membros respeitem o Estado de Direito e os direitos humanos, tendo sido um motor decisivo para consolidar a própria democracia portuguesa após o 25 de Abril.<br><br>
+            Contudo, é fundamental reconhecer os seus limites. A União Europeia não é um Estado federal e, na área da defesa, continua dependente da NATO. Além disso, a regra da unanimidade na política externa torna as decisões lentas, e a ascensão de movimentos extremistas e crises internas no Estado de Direito mostram que a democracia europeia não é um dado adquirido."
+        </div>
+    </section>
+
+    <!-- CONCLUSÃO -->
+    <section>
+        <h2>4. Conclusão <span class="tempo">1 min</span></h2>
+        <div class="nota-orador">💡 Nota: Sintetizar a ligação entre os dois temas e encerrar com firmeza.</div>
+        <div class="fala">
+            "Em suma, a proteção da democracia exige um duplo compromisso: no plano nacional, através de uma Defesa Nacional constitucionalmente vinculada à liberdade e aos direitos dos cidadãos; e no plano internacional, através da cooperação na União Europeia. Apesar dos seus limites, a integração europeia continua a ser o nosso principal espaço de paz e estabilidade. Muito obrigado pela atenção, estamos agora disponíveis para responder às vossas questões."
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
